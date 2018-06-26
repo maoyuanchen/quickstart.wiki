@@ -60,5 +60,5 @@ sudo spctl --master-disable
 - 运行、调试插件 [React Native Console](https://github.com/beansoftapp/react-native-console )
 - 代码提示插件 [virtoolswebplayer/ReactNative-LiveTemplate](https://github.com/virtoolswebplayer/ReactNative-LiveTemplate)
 
-### 参考链接
+### 参考文章
 * [一起来点React Native](https://mp.weixin.qq.com/mp/homepage?__biz=MzIxNjEzNjUzOQ==&hid=1&sn=72c8a8629f4aed53032cc3dae91757fd&scene=18#wechat_redirect)
