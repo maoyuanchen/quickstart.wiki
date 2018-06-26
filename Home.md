@@ -1,5 +1,3 @@
-# React Native 学习备忘录
-
 ### React Native 中文站
 
 [文档、教程](https://reactnative.cn/)
