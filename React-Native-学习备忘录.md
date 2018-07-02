@@ -63,3 +63,4 @@ sudo spctl --master-disable
 
 ### 参考文章
 * [一起来点React Native](https://mp.weixin.qq.com/mp/homepage?__biz=MzIxNjEzNjUzOQ==&hid=1&sn=72c8a8629f4aed53032cc3dae91757fd&scene=18#wechat_redirect)
+* [ECMAScript 6 入门 - 阮一峰](http://es6.ruanyifeng.com/)
