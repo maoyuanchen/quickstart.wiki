@@ -59,6 +59,7 @@ sudo spctl --master-disable
 - 注意将 `javascirpt` 版本换成 `React JSX` 或 `Flow`
 - 运行、调试插件 [React Native Console](https://github.com/beansoftapp/react-native-console )
 - 代码提示插件 [virtoolswebplayer/ReactNative-LiveTemplate](https://github.com/virtoolswebplayer/ReactNative-LiveTemplate)
+- `react-native run-ios`指令默认启动iPhone6模拟器调试，可以添加`--simulator "iPhone X"`参数来指定调试模拟器
 
 ### 参考文章
 * [一起来点React Native](https://mp.weixin.qq.com/mp/homepage?__biz=MzIxNjEzNjUzOQ==&hid=1&sn=72c8a8629f4aed53032cc3dae91757fd&scene=18#wechat_redirect)
